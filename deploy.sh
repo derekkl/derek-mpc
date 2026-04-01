@@ -22,7 +22,7 @@ else
   echo "==> Waiting for first build..."
   oc logs -f bc/$APP_NAME
   echo "==> Exposing route..."
-  oc expose svc/$APP_NAME
+  oc create route edge --service=$APP_NAME
 fi
 
 echo ""
