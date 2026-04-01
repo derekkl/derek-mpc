@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Derek MPC</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="mpc">
+    <header>
+      <h1>DEREK MPC</h1>
+      <div class="controls">
+        <button id="btn-play">▶ PLAY</button>
+        <button id="btn-stop">■ STOP</button>
+        <button id="btn-clear">CLEAR</button>
+        <label>BPM <input id="bpm" type="number" value="120" min="40" max="240" /></label>
+        <label>SWING <input id="swing" type="range" min="0" max="100" value="0" /></label>
+      </div>
+    </header>
+
+    <div class="sequencer" id="sequencer"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
